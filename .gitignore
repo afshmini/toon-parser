@@ -1,0 +1,45 @@
+# See https://help.github.com/articles/ignoring-files for more about ignoring files.
+
+# Bundler
+/.bundle
+/vendor/bundle
+
+# Gem build artifacts
+*.gem
+*.gem.lock
+/pkg/
+
+# Documentation
+/.yardoc
+/_yardoc/
+/doc/
+/rdoc/
+
+# Test coverage
+/coverage/
+/.rspec_status
+
+# IDE and editor files
+/.idea/
+/.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary files
+/tmp/
+*.log
+
+# Local test files
+/tmp/*.txt
+/tmp/*.toon
+
+# RVM
+.ruby-version
+.ruby-gemset
+
+# Environment variables
+.env
+.env.local
+
